@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+<p align="center">
+  <a href="https://verakaistudio.com/verastreamchat/">Página oficial</a>
+  ·
   <a href="https://github.com/RGuevara53/VeraStreamChat/releases">Descargas</a>
   ·
   <a href="https://dc.verakaistudio.com">Discord y soporte</a>
